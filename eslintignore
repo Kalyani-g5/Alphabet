@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+build/
+dist/
+*.min.js
+*.min.css
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage directory
+coverage/
+
+# Generated files
+*.generated.*
+eslint-report.json
+
+# Public assets
+public/
+
+# Package lock files
+package-lock.json
+yarn.lock
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Cache files
+.eslintcache
+.stylelintcache
+
+# Temporary files
+*.tmp
+*.temp
+
+# Configuration files that don't need linting
+*.config.js
+*.config.ts
